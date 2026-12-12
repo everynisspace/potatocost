@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAF5EA">
+<title>PotatoCost – Kalkulator HPP Olahan Kentang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+<nav id="nav" aria-label="Menu utama">
+  <div class="brand"><span>🥔</span> PotatoCost</div>
+  <button data-act="go" data-v="home" data-nav="home"><i data-lucide="house"></i><span>Beranda</span></button>
+  <button data-act="go" data-v="calc" data-nav="calc"><i data-lucide="calculator"></i><span>Kalkulator</span></button>
+  <button data-act="go" data-v="recipes" data-nav="recipes"><i data-lucide="book-open"></i><span>Resep Saya</span></button>
+  <button data-act="go" data-v="history" data-nav="history"><i data-lucide="history"></i><span>Riwayat</span></button>
+</nav>
+<main>
+  <section id="v-home" class="view"></section>
+  <section id="v-calc" class="view"></section>
+  <section id="v-recipes" class="view"></section>
+  <section id="v-form" class="view"></section>
+  <section id="v-history" class="view"></section>
+</main>
+<div id="sheet" class="sheet" hidden><div class="panel" id="panel"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
